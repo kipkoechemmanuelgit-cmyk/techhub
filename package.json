@@ -1,0 +1,18 @@
+{
+  "name": "koechii-tech-arena",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && git init && git add -A && git commit -m \"deploy\" && git branch -M gh-pages && git remote add origin <YOUR_GITHUB_REPO_URL> || true"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
